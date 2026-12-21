@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.famtoon-tools/
+.famtoon-data/
+.test-output/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+__pycache__/
+.tmp/
+*.mp4
+*.zip
+*.sqlite*
+*.gguf
+*.onnx

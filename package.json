@@ -1,0 +1,32 @@
+{
+  "name": "famtoon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.11"
+  },
+  "dependencies": {
+    "@fastify/static": "11.0.0",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/player": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "fastify": "5.12.8",
+    "node": "22.23.5",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.547",
+    "tsx": "4.20.6"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "start": "node --experimental-sqlite --import tsx src/app/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "typescript": "5.8.3",
+    "vite": "6.4.6"
+  }
+}

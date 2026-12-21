@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FamToon · 캐릭터 견본실</title>
+<style>
+*{box-sizing:border-box}html{background:#f4f0e7;color:#282a28;font-family:system-ui,"Malgun Gothic",sans-serif}body{margin:0}main{max-width:1140px;margin:auto;padding:26px 32px 64px}.top,.heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.top{padding:0 0 18px;border-bottom:2px solid #303c35}.brand{font-size:20px;font-weight:800;letter-spacing:-.055em}.top a,footer a{color:#315f4c}.top a{font-size:14px;text-underline-offset:4px}h1{font-family:Georgia,"Malgun Gothic",serif;line-height:1.04;font-size:clamp(38px,7vw,70px);letter-spacing:-.075em;margin:26px 0 12px}p{line-height:1.55;color:#545e55}h2{margin:0;font-size:clamp(21px,3vw,30px);letter-spacing:-.055em}.stage{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 28px}.tile{margin:0;border-radius:18px;overflow:hidden;background:#e9dac6;border:1px solid #c7b8a6;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:16px;padding:12px 18px}.tile img{height:120px;width:120px;object-fit:contain}.tile:first-child img{border-radius:12px;object-fit:cover;object-position:50% 27%}.tile figcaption{font-weight:700}.tile small{display:block;font-weight:400;margin-top:6px;line-height:1.4;color:#44574b}.tile.result{background:#d6e2d4;border-color:#bac9b7}.heading{margin:20px 0 12px}.heading button{border:1px solid #627767;background:#fff9ec;border-radius:99px;padding:8px 13px;color:#284e37;cursor:pointer}.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.card{background:#fffbf3;border:1px solid #c9c5b9;border-radius:14px;cursor:pointer;color:inherit;padding:10px 6px 14px;display:flex;flex-direction:column;align-items:center;gap:5px;transition:background .15s;text-wrap:balance}.card:hover,.card[aria-pressed=true]{background:#e5eee1;border-color:#42644a}.card[aria-pressed=true]{box-shadow:inset 0 0 0 1px #42644a}.card img{width:100%;height:142px}.card strong{font-size:16px}.card small{font-size:12px;color:#515c52}button:focus-visible,a:focus-visible{outline:3px solid #245d80;outline-offset:3px}.choices{margin-top:28px}footer{margin-top:30px;border-top:1px solid #c7c4b8;padding-top:12px;font-size:12px;color:#5a615b}@media(max-width:740px){main{padding:16px}.stage{gap:8px}.tile{padding:10px;text-align:center;display:flex;flex-direction:column;gap:5px}.tile img{height:90px;width:90px}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.card img{height:100px}.card small{display:none}}@media(max-width:420px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.top a{font-size:12px}}
+</style>
+<main><div class="top"><span class="brand">FamToon</span><a href="/">가족 회화 작업실 열기 ↗</a></div>
+<h1>캐릭터 견본실</h1><p>한 장의 사진을 다섯 그림체로 그렸습니다. 후보를 누르면 크게 볼 수 있습니다.</p>
+<div class="stage"><figure class="tile"><img src="characters/reference.jpg" alt="주황색 우주복을 입은 아일린 콜린스의 공개 예시 사진"><figcaption>예시 원본 사진<small>아일린 콜린스 · NASA</small></figcaption></figure>
+<figure class="tile result" aria-live="polite"><img id="subject" src="characters/paper.svg" alt=""><figcaption><span id="caption">종이 콜라주</span><small id="hint">사진의 색을 기준으로 추천한 그림체</small></figcaption></figure></div>
+<section id="five"><div class="heading"><h2>사진 한 장, 다섯 그림체</h2><button type="button" id="recommend">추천 보기</button></div><div class="cards"><button type="button" class="card" data-family="photo" data-key="storybook" data-label="동화책" aria-pressed="false"><img src="characters/storybook.svg" alt=""><strong>동화책</strong><small>옷깃과 볼에 부드럽게 번지는 색</small></button>
+<button type="button" class="card" data-family="photo" data-key="pixel" data-label="픽셀 모험가" aria-pressed="false"><img src="characters/pixel.svg" alt=""><strong>픽셀 모험가</strong><small>작은 사각형으로 그린 게임 속 주인공</small></button>
+<button type="button" class="card" data-family="photo" data-key="clay" data-label="클레이 인형" aria-pressed="false"><img src="characters/clay.svg" alt=""><strong>클레이 인형</strong><small>둥근 얼굴과 도톰한 멜빵바지</small></button>
+<button type="button" class="card" data-family="photo" data-key="ink" data-label="흑백 만화" aria-pressed="false"><img src="characters/ink.svg" alt=""><strong>흑백 만화</strong><small>길게 뻗은 실루엣과 강한 명암</small></button>
+<button type="button" class="card" data-family="photo" data-key="paper" data-label="종이 콜라주" aria-pressed="false"><img src="characters/paper.svg" alt=""><strong>종이 콜라주</strong><small>겹쳐 붙인 색종이의 모서리와 그림자</small></button></div></section>
+<section class="choices" id="presets"><div class="heading"><h2>사진 없이 고르는 캐릭터</h2></div><div class="cards"><button type="button" class="card" data-family="preset" data-key="fox" data-label="여우" aria-pressed="false"><img src="characters/fox.svg" alt=""><strong>여우</strong></button>
+<button type="button" class="card" data-family="preset" data-key="toast" data-label="식빵" aria-pressed="false"><img src="characters/toast.svg" alt=""><strong>식빵</strong></button>
+<button type="button" class="card" data-family="preset" data-key="mushroom" data-label="버섯" aria-pressed="false"><img src="characters/mushroom.svg" alt=""><strong>버섯</strong></button>
+<button type="button" class="card" data-family="preset" data-key="robot" data-label="로봇" aria-pressed="false"><img src="characters/robot.svg" alt=""><strong>로봇</strong></button>
+<button type="button" class="card" data-family="preset" data-key="whale" data-label="고래" aria-pressed="false"><img src="characters/whale.svg" alt=""><strong>고래</strong></button></div></section>
+<footer>제작 예시에 사용한 사진은 NASA가 촬영했으며 scikit-image가 공개 도메인 자료로 제공합니다. <a href="https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut">사진 출처</a></footer>
+</main>
+<script>
+const cards=Array.from(document.querySelectorAll('.card'));
+function show(card,recommended){
+  for(const c of cards)c.setAttribute('aria-pressed',String(c===card));
+  document.querySelector('#subject').src='characters/'+card.dataset.key+'.svg';
+  document.querySelector('#caption').textContent=card.dataset.label;
+  document.querySelector('#hint').textContent=card.dataset.family==='preset'?'사진 없이 선택한 캐릭터':recommended?'사진의 색을 기준으로 추천한 그림체':'같은 사진에서 직접 선택한 그림체';
+}
+for(const c of cards)c.addEventListener('click',()=>show(c,false));
+const recommend=()=>show(cards.find(c=>c.dataset.key==='paper'),true);
+document.querySelector('#recommend').addEventListener('click',recommend);recommend();
+</script></html>
